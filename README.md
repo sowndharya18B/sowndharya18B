@@ -1,8 +1,13 @@
-&#x20;\<img src="[https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=SOWNDHARYA%20BOOPATHI&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descSize=18&descAlignY=55&textBg=false](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=gradient\&customColorList=6,11,20,29\&text=SOWNDHARYA%20BOOPATHI\&fontSize=48\&fontColor=fff\&animation=twinkling\&fontAlignY=35\&desc=Full%20Stack%20Developer\&descSize=18\&descAlignY=55\&textBg=false)"/>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Show+up+every+day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=4000\&pause=1000\&color=00FF41\&center=true\&vCenter=true\&width=650\&lines=Show+up+every+day)..." alt="Typing introduction" /> \</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=SOWNDHARYA%20BOOPATHI&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descSize=18&descAlignY=55&textBg=false" width="100%" />
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sowndharya18B&label=Profile%20views&color=00FFFF&style=flat-square](https://komarev.com/ghpvc/?username=sowndharya18B\&label=Profile%20views\&color=00FFFF\&style=flat-square)" alt="Profile views" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Show+up+every+day..." />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sowndharya18B&label=Profile%20views&color=00FFFF&style=flat-square" />
+</p>
 
 ## 📌 About Me
 
@@ -12,13 +17,27 @@
 - 🎯 Currently looking for opportunities as a Full Stack Developer.
 - 🤝 Open to learning, collaboration, and exciting projects.
 
-\<h2 align="center">Connect with me:\</h2>
+<h2 align="center">Connect with me:</h2>
 
-\<p align="center">   \<a href="[https://auth.geeksforgeeks.org/user/sowndharya18](https://auth.geeksforgeeks.org/user/sowndharya18)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg)" height="30" width="40" alt="GeeksforGeeks"/>   \</a>   \<a href="[https://www.instagram.com/sowww.\_.18/](https://www.instagram.com/sowww._.18/)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg)" height="30" width="40" alt="Instagram"/>   \</a>   \<a href="[https://leetcode.com/sowndharya18/](https://leetcode.com/sowndharya18/)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" height="30" width="40" alt="LeetCode"/>   \</a>   \<a href="[https://www.linkedin.com/in/sowndharya18b/](https://www.linkedin.com/in/sowndharya18b/)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" height="30" width="40" alt="LinkedIn"/>   \</a> \</p>
+<p align="center">
+  <a href="https://auth.geeksforgeeks.org/user/sowndharya18">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" height="30" width="40" />
+  </a>
+  <a href="https://www.instagram.com/sowww._.18/">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
+  </a>
+  <a href="https://leetcode.com/sowndharya18/">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="40" width="40" />
+  </a>
+  <a href="https://www.linkedin.com/in/sowndharya18b/">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
+  </a>
+</p>
 
 ## 🛠️ Languages and Tools
 
-|                                                     Languages                                                     |                                                    Frameworks & Runtime                                                   |                                                  Databases                                                  |                                              IDEs                                             |                                                         Tools                                                         |
-| :---------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------: |
-| \<img src="[https://skillicons.dev/icons?i=java,js,html,css](https://skillicons.dev/icons?i=java,js,html,css)" /> | \<img src="[https://skillicons.dev/icons?i=react,nodejs,express](https://skillicons.dev/icons?i=react,nodejs,express)" /> | \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" /> | \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" /> | \<img src="[https://skillicons.dev/icons?i=git,github,postman](https://skillicons.dev/icons?i=git,github,postman)" /> |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,vscode,git,github,postman&perline=6" />
+</p>
+
 
