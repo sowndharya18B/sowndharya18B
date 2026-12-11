@@ -1,5 +1,5 @@
 
-## 👋 Hi! I'm Sowndharya Boopathi, a MERN Stack Developer exploring LLMs and Cloud Computing!
+## Hi! I'm Sowndharya Boopathi, a MERN Stack Developer exploring LLMs and Cloud Computing!
 
 <div style="display: inline_block"><br>
   
