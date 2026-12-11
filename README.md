@@ -1,7 +1,14 @@
-## Oiii eu sou a Rafaella Ballerini, criadora de conteúdo de programação e tecnologia!
 
-Pessoal que veio atrás do **Github Stats:** a API provavelmente saiu do ar nesse período,
-mas você pode adicionar a sua própria, seguindo esse [tutorial](https://github.com/anuraghazra/github-readme-stats/blob/master/readme.md#deploy-on-your-own-vercel-instance)
+## 👋 Hi there! I'm Sowndharya Boopathi
+### 💻 MERN Stack | Exploring AI & Cloud Technologies
+I'm passionate about programming, technology, and building meaningful digital experiences!
+
+### ✨ My Philosophy
+
+> "Show up every day. Learn continuously. Build consistently. Grow endlessly."
+
+### 📌 Explore My Work
+Feel free to explore my repositories, check out my projects, and connect with me. Every project is another opportunity to learn something new!
 
 <div style="display: inline_block"><br>
   
